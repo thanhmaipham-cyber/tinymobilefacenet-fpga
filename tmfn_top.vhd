@@ -258,29 +258,3 @@ begin
     );
 
 end architecture rtl;
-```[cite: 10, 11, 12, 13]
-
-### Các bước áp dụng và kiểm tra `tmfn_top.vhd`
-
-<Steps>
-  <Step subtitle="Khoảng 2 phút" title="Lưu file tmfn_top.vhd vào thư mục dự án">
-    Tạo file mới tên chính xác là `tmfn_top.vhd` trong thư mục chứa các file `.vhd` trên máy tính, dán đoạn code ở trên vào và lưu lại.
-    *Kiểm chứng:* File `tmfn_top.vhd` nằm cùng cấp với `layer_config_pkg.vhd`, `tmfn_controller.vhd`, `tmfn_agu.vhd`, `tmfn_mem_subsys_top.vhd` và `tmfn_compute_subsys_top.vhd`[cite: 6, 10, 11, 12, 13].
-  </Step>
-  <Step subtitle="Khoảng 2 phút" title="Biên dịch đúng thứ tự file">
-    Trong công cụ VHDL của bạn, biên dịch `layer_config_pkg.vhd` đầu tiên, rồi đến các module con và cuối cùng là `tmfn_top.vhd`[cite: 8, 10, 11, 12, 13].
-    *Kiểm chứng:* Công cụ không báo lỗi thiếu package, sai tên cổng hoặc lệch độ rộng vector[cite: 8, 10, 11, 12, 13].
-  </Step>
-  <Step subtitle="Khoảng 2 phút" title="Tải tmfn_top.vhd lên GitHub">
-    Quay lại giao diện repository `tinymobilefacenet-fpga` trên trình duyệt, bấm **Add file** > **Upload files**, chọn `tmfn_top.vhd` và bấm **Commit changes**[cite: 3].
-    *Kiểm chứng:* Tên `tmfn_top.vhd` xuất hiện trong danh sách file của repository trên GitHub[cite: 3].
-  </Step>
-</Steps>
-
-Nếu khi biên dịch `tmfn_top.vhd` hoặc nối với testbench gặp thông báo lỗi cụ thể, hãy chọn nhanh bên dưới hoặc dán dòng lỗi để mình sửa tiếp:
-
-<ElicitationsGroup message="Bạn cần hỗ trợ tiếp ở điểm nào?">
-  <Elicitation label="Báo lỗi khi biên dịch" query="Mình biên dịch tmfn_top.vhd bị báo lỗi, mình dán dòng lỗi để bạn sửa giúp nhé."/>
-  <Elicitation label="Nối với testbench 18 tầng" query="Biên dịch tmfn_top.vhd xong rồi, hướng dẫn mình cách nối testbench và nạp file .mem chạy 18 tầng."/>
-  <Elicitation label="Cách nạp Img/Wgt/Prm" query="Trong tmfn_top có các chân Img_Data_i, Wgt_Data_i, Prm_Data_i và Load_Done_i, mình cấp tín hiệu này thế nào?"/>
-</ElicitationsGroup>
